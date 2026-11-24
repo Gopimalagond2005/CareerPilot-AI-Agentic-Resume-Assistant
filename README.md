@@ -117,4 +117,5 @@ This project is licensed under the MIT License.
 
 ## 12. Screenshot
 <img width="1258" height="685" alt="Screenshot 2026-11-25 012122" src="https://github.com/user-attachments/assets/f98d43eb-3cee-4af8-b0e4-e1b6cd2434a0" />
+<img width="1261" height="670" alt="Screenshot 2026-11-25 012202" src="https://github.com/user-attachments/assets/07a1438f-d62e-4099-8c0a-61e7873d25a7" />
 
