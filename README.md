@@ -115,3 +115,6 @@ Expected Graduation: 2027
 
 This project is licensed under the MIT License.
 
+## 12. Screenshot
+<img width="1258" height="685" alt="Screenshot 2026-11-25 012122" src="https://github.com/user-attachments/assets/f98d43eb-3cee-4af8-b0e4-e1b6cd2434a0" />
+
